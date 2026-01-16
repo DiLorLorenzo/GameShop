@@ -1,22 +1,25 @@
 package lorenzodl;
 
 public class Videogame  extends Game {
-    private enum Piattaforma {
+     enum Piattaforma {
         PC,
-        PlayStation5,
+        PLAYSTATION5,
         XBOX,
 
     }
-    private Piattaforma piattaforma;
+     Piattaforma piattaforma;
 
    private int OreDiGioco;
-    private enum Genere {
-        SoulsLike,
-        Puzzle,
-        Action,
+     enum Genere {
+        SOULSLIKE,
+        PUZZLE,
+        ACTION,
+         ADVENTURE,
+         PLATFORM
+
 
     }
-    private Genere genere;
+     Genere genere;
 
     protected Videogame(
             String id,
